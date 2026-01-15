@@ -1,0 +1,38 @@
+body {
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #0083c1;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.revenue {
+    background-color: #0083c1;
+    color: white;
+    font-weight: bold;
+}
+
+.cost {
+    background-color: #d95350;
+    color: white;
+    font-weight: bold;
+}
+
+.profit {
+    background-color: #5db85b;
+    color: white;
+    font-weight: bold;
+}
